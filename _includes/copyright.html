@@ -8,6 +8,6 @@
 {%- capture this_year -%}
   {{ site.time | date: "%Y" }}
 {%- endcapture -%}
-{%- assign site_author = site.author.name | default: site.author | default: site.name -%}
+{%- assign site_author = site.author.name | default: site.author | default: site.title -%}
 <small>© {{ first_year }}{{ this_year }} {{ site_author }}. All Rights Reserved.</small>
 </div>
